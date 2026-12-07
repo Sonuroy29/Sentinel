@@ -276,7 +276,7 @@ Features described in this README represent the intended system capabilities and
 
 | Role | Responsibility |
 |---|---|
-| Project Owner | Project direction, development, and final decisions |
+| Project Owner - Team Strix | Project direction, development, and final decisions |
 | Primary Developer – Claude | Code implementation, debugging, and testing |
 | Project Architect – ChatGPT | System architecture, technical guidance, and implementation review |
 
